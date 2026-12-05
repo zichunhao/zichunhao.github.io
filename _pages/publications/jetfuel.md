@@ -25,7 +25,7 @@ Accepted at the ML4PS 2026 workshop. I served as a mentor on this work, led by A
 ## Cite
 
 ```bibtex
-@article{sharma2026jetfuel,
+@misc{sharma2026jetfuelphysicsinformedrecipeparticle,
       title={JetFUEL: A physics-informed recipe for particle cloud generation with flow matching},
       author={Arjun Sharma and Zichun Hao and Raghav Kansal and Abhijith Gandrakota and Jennifer Ngadiuba and Maria Spiropulu},
       year={2026},
