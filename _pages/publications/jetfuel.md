@@ -7,7 +7,7 @@ nav: false
 
 Arjun Sharma, Zichun Hao, Raghav Kansal, Abhijith Gandrakota, Jennifer Ngadiuba, Maria Spiropulu
 
-Accepted at the ML4PS 2026 workshop. I served as a mentor on this work, led by Arjun Sharma.
+Accepted at the ML4PS 2026 workshop. Led by Arjun Sharma.
 
 <div style="text-align: center">
   <img src="/assets/img/publication_preview/arxiv-2611.39235-page.png" alt="JetFUEL paper" style="max-width: min(420px, 100%); border-radius: 8px" loading="lazy">
