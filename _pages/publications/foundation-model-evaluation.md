@@ -7,7 +7,7 @@ nav: false
 
 Michael Chen, Raghav Kansal, Abhijith Gandrakota, Zichun Hao, Jennifer Ngadiuba, Maria Spiropulu
 
-Presented at the ML4PS workshop at NeurIPS 2025. Led by Michael Chen.
+Presented at the ML4PS workshop at NeurIPS 2025. I served as a mentor on this work, led by Michael.
 
 <div style="text-align: center">
   <img src="/assets/img/publication_preview/arxiv-2511.12829-page.png" alt="Evaluation framework overview" style="max-width: min(420px, 100%); border-radius: 8px" loading="lazy">
