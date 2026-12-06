@@ -10,7 +10,7 @@ Arjun Sharma, Zichun Hao, Raghav Kansal, Abhijith Gandrakota, Jennifer Ngadiuba,
 Accepted at the ML4PS 2026 workshop. I served as a mentor on this work, led by Arjun.
 
 <div style="text-align: center">
-  <img src="/assets/img/publication_preview/arxiv-2611.39235-page.png" alt="JetFUEL paper" style="max-width: min(420px, 100%); border-radius: 8px" loading="lazy">
+  <img src="/assets/img/publication_preview/arxiv-2611.39235-page.png" alt="JetFUEL architecture pipeline and message-passing layer (Figure 1)" style="max-width: 100%; border-radius: 8px" loading="lazy">
 </div>
 
 ## Abstract
