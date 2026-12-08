@@ -10,7 +10,7 @@ Zichun Hao, Raghav Kansal, Abhijith Gandrakota, Chang Sun, Haoyang Li, Zihan Zha
 Accepted at NeurIPS 2026. An earlier workshop version, "RINO: Renormalization Group Invariance with No Labels," was a spotlight paper at the ML4PS workshop at NeurIPS 2025, offered to about 1% of the workshop's accepted papers. RINO is a step towards self-supervised foundation models for jets.
 
 <div style="text-align: center">
-  <img src="/assets/img/publication_preview/rino-page.png" alt="RINO training pipeline (Figure 1b)" style="max-width: 100%; border-radius: 8px" loading="lazy">
+  <img src="/assets/img/publication_preview/rino-page.png" alt="RINO overview: multi-scale kT clustering views of a jet and the self-distillation training pipeline (Figure 1)" style="max-width: min(640px, 100%); border-radius: 8px" loading="lazy">
 </div>
 
 ## Summary
