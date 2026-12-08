@@ -29,6 +29,8 @@ Supervised machine learning in high energy physics is trained on labeled simulat
 
 ## Cite
 
+{% raw %}
+
 ```bibtex
 @inproceedings{hao2026rino,
       title={{RINO}: Renormalization Group Distillation with No Labels},
@@ -38,6 +40,8 @@ Supervised machine learning in high energy physics is trained on labeled simulat
       url={https://openreview.net/forum?id=AcrP0wGLpF}
 }
 ```
+
+{% endraw %}
 
 Workshop version:
 
