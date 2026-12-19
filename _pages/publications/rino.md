@@ -7,6 +7,8 @@ nav: false
 
 Zichun Hao, Raghav Kansal, Abhijith Gandrakota, Chang Sun, Haoyang Li, Zihan Zhao, Jennifer Ngadiuba, Javier Duarte, Maria Spiropulu
 
+**TL;DR** RINO learns from unlabeled jets by aligning views across multiple physical scales, giving representations that transfer better under domain shift to help bridge simulation and real collider data.
+
 Accepted at NeurIPS 2026. An earlier workshop version, "RINO: Renormalization Group Invariance with No Labels," was a spotlight paper at the ML4PS workshop at NeurIPS 2025, offered to about 1% of the workshop's accepted papers. To the best of our knowledge, RINO is the first self-supervised learning framework to construct its training views by clustering each jet at multiple scales.
 
 <div style="text-align: center">
